@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexo AI - Sistema Inteligente</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <div class="header">
+            <div class="status-dot"></div>
+            <h2>NEXO<span>AI</span></h2>
+        </div>
+        
+        <div class="display-area">
+            <p id="status-text">Iniciando sistemas...</p>
+            <div id="caixa-nexo">
+                <p id="resposta-texto">Diga "Oi Nexo" para ativar.</p>
+            </div>
+        </div>
+
+        <div id="central-comando">
+            <div class="status-bar">
+                <span>🛰️ GPS: ATIVO</span>
+                <span id="label-bateria">BAT: --%</span>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="campoTexto" placeholder="Digite ou fale com o Nexo...">
+            <input type="file" id="inputFoto" accept="image/*" capture="environment" style="display: none;">
+            
+            <div class="botoes-grid">
+                <button id="btnFoto" class="btn-secundario">📸 FOTO</button>
+                <button id="btnOuvir" class="btn-secundario" style="background: #a855f7;">🎤 OUVIR</button>
+                <button id="enviarTexto" class="btn-principal">ENVIAR</button>
+                <button id="btnEmergencia" class="btn-sos">SOS</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
